@@ -1,0 +1,10 @@
+*.a
+*.o
+.DS_Store
+.clangd
+.vscode
+bin
+build
+compile_commands.json
+docs
+temp
